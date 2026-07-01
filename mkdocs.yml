@@ -1,0 +1,23 @@
+site_name: MERN Vite Tailwind AI Guide
+site_description: Professional documentation guide for teaching MERN, Vite, Tailwind, and AI integration
+site_author: EduInsight
+
+nav:
+  - Home: index.md
+  - Getting Started:
+      - Overview: getting-started/overview.md
+      - Prerequisites: getting-started/prerequisites.md
+  - Tutorials:
+      - Project Setup: tutorials/setup.md
+      - Backend Development: tutorials/backend.md
+      - Backend Files and Routes: tutorials/backend-files-routes.md
+      - Frontend Development: tutorials/frontend.md
+      - Frontend Pages and Components: tutorials/frontend-pages-components.md
+      - Full Demo App: tutorials/demo-app-full.md
+      - AI Integration: tutorials/ai.md
+      - Instructor Version: tutorials/instructor-guide.md
+  - Deployment:
+      - Deploying the Project: deployment/deploy.md
+
+theme:
+  name: material

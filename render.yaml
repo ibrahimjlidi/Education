@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: mern-docs-guide
+    env: python
+    buildCommand: pip install -r requirements.txt && mkdocs build
+    startCommand: python -m http.server 10000 --directory site
+    plan: free
